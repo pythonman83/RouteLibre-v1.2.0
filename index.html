@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light" data-text-scale="1" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- ── SEO & Description ── -->
+  
+  <meta name="description" content="Communauté de voyageurs en situation de handicap. Partagez vos expériences, découvrez des hôtels accessibles et inspirez d'autres voyageurs.">
+  <meta name="keywords" content="voyage accessible, handicap, tourisme inclusif, hôtel accessible, fauteuil roulant, voyage PMR">
+  <meta name="author" content="RouteLibre">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://route-libre.fr/">
+
+  <!-- ── Open Graph ── -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="RouteLibre — Voyages Accessibles pour Tous">
+  <meta property="og:description" content="Communauté de voyageurs en situation de handicap. Partagez vos expériences, découvrez des hôtels accessibles et inspirez d'autres voyageurs.">
+  <meta property="og:url"         content="https://route-libre.fr/">
+  <meta property="og:locale"      content="fr_FR">
+  <meta property="og:site_name"   content="RouteLibre">
+
+  <!-- ── Twitter Card ── -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="RouteLibre — Voyages Accessibles pour Tous">
+  <meta name="twitter:description" content="Communauté de voyageurs en situation de handicap.">
+
+  <!-- ── JSON-LD Structured Data ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "RouteLibre",
+    "description": "Communauté de voyageurs en situation de handicap",
+    "url": "https://route-libre.fr/",
+    "inLanguage": "fr",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://route-libre.fr/#recherche={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <!-- ── Favicon (SVG inline) ── -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230F766E'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-size='18' fill='white'>✈</text></svg>">
+
+  <!-- ── Google Fonts ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- ── Bootstrap 5.3.0 CSS ── -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+        integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM"
+        crossorigin="anonymous">
+
+  <!-- ── Bootstrap Icons 1.11.3 ── -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <title>RouteLibre — Voyages accessibles pour tous</title>
+
+  <!-- ── Styles personnalisés ── -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- ════════════════════════════════════════════════════
+       SKIP LINK — Accessibilité clavier (WCAG 2.4.1)
+  ════════════════════════════════════════════════════ -->
+  <a href="#main-content" id="skip-link" class="skip-link">
+    Aller au contenu principal
+  </a>
+
+  <!-- ════════════════════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════════════════ -->
+  <nav id="main-navbar"
+       class="navbar navbar-expand-lg"
+       role="navigation"
+       aria-label="Navigation principale">
+    <div class="container-xl">
+
+      <!-- Logo / Brand -->
+      <a class="navbar-brand" href="#home" aria-label="RouteLibre — Retour à l'accueil">
+        <div class="brand-logo" aria-hidden="true">
+          <i class="bi bi-airplane-fill"></i>
+        </div>
+        <span>RouteLibre</span>
+      </a>
+
+      <!-- Toggle mobile -->
+      <button class="navbar-toggler border-0 btn-icon"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarMain"
+              aria-controls="navbarMain"
+              aria-expanded="false"
+              aria-label="Ouvrir ou fermer le menu de navigation">
+        <i class="bi bi-list" style="font-size:1.3rem;" aria-hidden="true"></i>
+      </button>
+
+      <!-- Menu principal -->
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0" role="list">
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#home" aria-current="false">
+              <i class="bi bi-house me-1" aria-hidden="true"></i>Accueil
+            </a>
+          </li>
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#publications">
+              <i class="bi bi-newspaper me-1" aria-hidden="true"></i>Publications
+            </a>
+          </li>
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#hotels">
+              <i class="bi bi-building me-1" aria-hidden="true"></i>Hôtels
+            </a>
+          </li>
+          <li class="nav-item" role="listitem">
+            <a class="nav-link" href="#community">
+              <i class="bi bi-people me-1" aria-hidden="true"></i>Communauté
+            </a>
+          </li>
+        </ul>
+
+        <!-- Contrôles droite -->
+        <div class="d-flex align-items-center gap-2 flex-wrap" id="navbar-controls">
+          <!-- Bouton taille texte -->
+          <button id="btn-text-scale"
+                  class="btn-icon text-scale-btn"
+                  title="Ajuster la taille du texte"
+                  aria-label="Ajuster la taille du texte (actuellement normale)"
+                  aria-live="polite">
+            <span aria-hidden="true">Aa</span>
+          </button>
+
+          <!-- Bouton thème -->
+          <button id="btn-theme"
+                  class="btn-icon"
+                  title="Basculer le thème clair / sombre"
+                  aria-label="Basculer entre le thème clair et sombre"
+                  aria-pressed="false">
+            <i class="bi bi-moon-stars" id="theme-icon" aria-hidden="true"></i>
+          </button>
+
+          <!-- Boutons auth (injectés par JS) -->
+          <div id="auth-buttons"></div>
+        </div>
+      </div><!-- /collapse -->
+
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════════════
+       CONTENU PRINCIPAL
+       aria-live="polite" : annonces changements de page SPA
+  ════════════════════════════════════════════════════ -->
+  <main id="main-content"
+        tabindex="-1"
+        aria-label="Contenu principal"
+        aria-live="polite"
+        aria-atomic="false">
+
+    <!-- Contenu injecté par app.js selon la route #hash -->
+    <div id="app-root">
+      <!-- État de chargement initial -->
+      <div class="container-xl py-5 text-center" role="status" aria-label="Chargement de l'application">
+        <div class="spinner-border text-primary" style="width:3rem;height:3rem;" aria-hidden="true"></div>
+        <p class="mt-3 text-muted">Chargement de RouteLibre…</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════ -->
+  <footer role="contentinfo" aria-label="Pied de page">
+    <div class="container-xl">
+      <div class="row g-4 mb-4">
+        <div class="col-lg-4">
+          <div class="footer-brand mb-2">
+            <i class="bi bi-airplane-fill me-1" aria-hidden="true"></i>RouteLibre
+          </div>
+          <p class="mb-3" style="font-size:.9rem; max-width:280px;">
+            La communauté des voyageurs en situation de handicap — parce que chaque aventure mérite d'être partagée.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="#" class="btn-icon" aria-label="Facebook RouteLibre">
+              <i class="bi bi-facebook" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="btn-icon" aria-label="Twitter RouteLibre">
+              <i class="bi bi-twitter-x" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="btn-icon" aria-label="Instagram RouteLibre">
+              <i class="bi bi-instagram" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <h3 style="font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.75rem;">
+            Navigation
+          </h3>
+          <ul class="list-unstyled d-flex flex-column gap-2" style="font-size:.875rem;">
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#hotels">Hôtels accessibles</a></li>
+            <li><a href="#community">Communauté</a></li>
+          </ul>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <h3 style="font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.75rem;">
+            Compte
+          </h3>
+          <ul class="list-unstyled d-flex flex-column gap-2" style="font-size:.875rem;">
+            <li><a href="#login">Se connecter</a></li>
+            <li><a href="#register">Créer un compte</a></li>
+            <li><a href="#profile">Mon profil</a></li>
+            <li><a href="#new-publication">Publier</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4">
+          <h3 style="font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.75rem;">
+            Accessibilité
+          </h3>
+          <p style="font-size:.875rem; line-height:1.6;">
+            Ce site respecte les recommandations WCAG 2.2 niveau AA.
+            Utilisez <kbd>Tab</kbd> pour naviguer au clavier,
+            <kbd>Alt+1</kbd> pour aller au contenu principal.
+          </p>
+          <p style="font-size:.8rem; margin-top:.5rem;">
+            <a href="#community" class="text-muted">Signaler un problème d'accessibilité</a>
+          </p>
+        </div>
+      </div>
+
+      <hr style="border-color:var(--border-color); margin:0 0 1rem;">
+      <div class="d-flex justify-content-between align-items-center flex-wrap gap-2" style="font-size:.8rem;">
+        <p class="mb-0">
+          © <span id="footer-year"></span> RouteLibre — Application pédagogique MODE 83 · Draguignan
+        </p>
+        <div class="d-flex gap-3 flex-wrap">
+          <a href="#" class="text-muted">Mentions légales</a>
+          <a href="#" class="text-muted">Politique de confidentialité</a>
+          <a href="#" class="text-muted">Accessibilité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════════════════════════════════
+       BOUTON RETOUR EN HAUT
+  ════════════════════════════════════════════════════ -->
+  <!-- <button id="back-to-top"
+          aria-label="Retourner en haut de page"
+          title="Haut de page">
+    <i class="bi bi-arrow-up" aria-hidden="true" title="Haut de page"></i>
+  </button> -->
+
+  <!-- ════════════════════════════════════════════════════
+       CONTAINER TOASTS (aria-live pour SR)
+  ════════════════════════════════════════════════════ -->
+  <div id="toast-container"
+       role="region"
+       aria-label="Notifications"
+       aria-live="polite"
+       aria-atomic="false">
+  </div>
+
+  <!-- ════════════════════════════════════════════════════
+       ANNONCEUR LECTEUR D'ÉCRAN
+  ════════════════════════════════════════════════════ -->
+  <div id="sr-announcer"
+       class="sr-only"
+       role="status"
+       aria-live="polite"
+       aria-atomic="true">
+  </div>
+
+  <!-- ════════════════════════════════════════════════════
+       SCRIPTS — Bootstrap 5.3.0
+  ════════════════════════════════════════════════════ -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+          crossorigin="anonymous"></script>
+
+  <!-- ════════════════════════════════════════════════════
+       SCRIPTS APPLICATION (ordre important)
+  ════════════════════════════════════════════════════ -->
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/admin.js"></script>
+
+  <!-- ════════════════════════════════════════════════════
+       TRADUCTION FR ↔ EN (aucune ressource externe)
+  ════════════════════════════════════════════════════ -->
+  <script src="js/translate.js"></script>
+
+  <!-- ════════════════════════════════════════════════════
+       INITIALISATION
+  ════════════════════════════════════════════════════ -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+      // Année footer
+      const fyEl = document.getElementById('footer-year');
+      if (fyEl) fyEl.textContent = new Date().getFullYear();
+
+      // Lancement SPA
+      if (typeof App !== 'undefined') {
+        App.init();
+      } else {
+        console.error('[RouteLibre] App introuvable — vérifiez app.js');
+      }
+
+      // Bouton retour en haut
+      const btt = document.getElementById('back-to-top');
+      if (btt) {
+        const onScroll = () => {
+          btt.classList.toggle('visible', window.scrollY > 400);
+        };
+        window.addEventListener('scroll', onScroll, { passive: true });
+        btt.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          // Focus skip link pour accessibilité
+          const skip = document.getElementById('skip-link');
+          if (skip) skip.focus();
+        });
+      }
+
+      // Raccourci clavier Alt+1 → contenu principal
+      document.addEventListener('keydown', (e) => {
+        if (e.altKey && e.key === '1') {
+          e.preventDefault();
+          const main = document.getElementById('main-content');
+          if (main) { main.focus(); main.scrollIntoView(); }
+        }
+      });
+
+    });
+  </script>
+
+
+  <!-- ════ ASCENSEUR PREMIUM — Retour haut de page ════ -->
+  <div class="elev-wrap" id="elevWrap" role="button" tabindex="0" aria-label="Retour en haut de page">
+    <div class="elev-pulse"></div>
+    <svg class="elev-svg" viewBox="0 0 72 72" aria-hidden="true">
+      <circle class="elev-track" cx="36" cy="36" r="28"/>
+      <circle class="elev-prog"  cx="36" cy="36" r="28" id="elevProg"/>
+    </svg>
+    <div class="elev-cabin">
+      <div class="elev-door-l"></div>
+      <div class="elev-door-r"></div>
+      <div class="elev-arrow"><i class="bi bi-arrow-up"></i></div>
+      <div class="elev-shine"></div>
+    </div>
+    <div class="elev-floor" id="elevFloor">01</div>
+    <span class="elev-tip" aria-hidden="true">Retour au sommet</span>
+    <div class="elev-ding" id="elevDing"></div>
+  </div>
+
+  <script>
+  /* ── Ascenseur Premium ──────────────────────────────────── */
+  (function () {
+    'use strict';
+
+    const wrap  = document.getElementById('elevWrap');
+    const prog  = document.getElementById('elevProg');
+    const floor = document.getElementById('elevFloor');
+    const ding  = document.getElementById('elevDing');
+    if (!wrap || !prog || !floor || !ding) return;
+
+    const CIRC     = 2 * Math.PI * 28; /* 175.93 */
+    const SECTIONS = document.querySelectorAll('section.section').length || 12;
+    let riding = false;
+    let checkInterval = null;
+
+    function scrollPct() {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      return max > 0 ? Math.min(window.scrollY / max, 1) : 0;
+    }
+
+    function floorLabel(pct) {
+      if (pct > 0.97) return 'RDC';
+      return String(Math.ceil((1 - pct) * SECTIONS)).padStart(2, '0');
+    }
+
+    /* Mise à jour scroll → anneau + étage */
+    function onScroll() {
+      const pct = scrollPct();
+      prog.style.strokeDashoffset = CIRC * pct;
+      floor.textContent = floorLabel(pct);
+      if (!riding) {
+        wrap.classList.toggle('elev-visible', window.scrollY > 250);
+      }
+    }
+
+    /* Arrivée au 12e étage */
+    function arrive() {
+      if (!riding) return;
+      riding = false;
+      clearInterval(checkInterval);
+
+      wrap.classList.remove('elev-riding');
+      floor.textContent = '12';
+
+      /* Ding */
+      ding.classList.remove('active');
+      void ding.offsetWidth;
+      ding.classList.add('active');
+
+      setTimeout(() => wrap.classList.remove('elev-visible'), 1100);
+    }
+
+    /* Déclencher la montée */
+    function ride() {
+      if (riding || window.scrollY < 10) return;
+      riding = true;
+
+      /* 1 — Fermer les portes */
+      wrap.classList.add('elev-riding');
+
+      /* 2 — Scroller après fermeture des portes */
+      setTimeout(() => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }, 390);
+
+      /* 3 — Surveiller la fin du scroll */
+      checkInterval = setInterval(() => {
+        if (window.scrollY < 4) arrive();
+      }, 60);
+
+      /* 4 — Sécurité si le scroll se termine vite */
+      setTimeout(arrive, 2500);
+    }
+
+    wrap.addEventListener('click', ride);
+    wrap.addEventListener('keydown', e => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ride(); }
+    });
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+Cette application est :
+
+Une Application universelle aidant les voyageurs en situation de handicap 
+à préparer leurs déplacements, trouver des lieux et services accessibles, 
+s’orienter facilement et voyager plus sereinement au quotidien.

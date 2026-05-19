@@ -1,0 +1,9 @@
+🔑 Comptes de démonstration
+
+| Email                   | Mot de passe    | Rôle           |
+
+| admin@accessvoyage.fr   | Admin2026!      | Administrateur |
+| sophie@demo.fr          | Demo2026!       | Utilisateur    |
+| thomas@demo.fr          | Demo2026!       | Utilisateur    |
+| marie@demo.fr           | Demo2026!       | Modérateur     |
+| catherine@demo.fr       | Demo2026!       | Utilisateur    |
